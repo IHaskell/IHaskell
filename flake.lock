@@ -87,18 +87,18 @@
         "type": "github"
       }
     },
-    "nixpkgs26_05": {
+    "nixpkgs26_11": {
       "locked": {
-        "lastModified": 1783350928,
-        "narHash": "sha256-m7BEp4ZehuwdQ7P7ZYkPHKnG+bpeswmtU8s9e8R1C+8=",
+        "lastModified": 1795962245,
+        "narHash": "sha256-o3ORiJrtd+3IKxx3ZDgvtx1cMrHajCyAgwTA+95x5CQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0f40be3ba0dd53c0eadf3c9237636d04d09c8f5b",
+        "rev": "ae107ecd6ac72aa6a39ba794c2ba20d1b569ca7c",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "release-26.05",
+        "ref": "release-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -124,7 +124,7 @@
         "flake-utils": "flake-utils",
         "hls": "hls",
         "nix-filter": "nix-filter",
-        "nixpkgs26_05": "nixpkgs26_05",
+        "nixpkgs26_11": "nixpkgs26_11",
         "nixpkgsMaster": "nixpkgsMaster"
       }
     },
