@@ -130,9 +130,7 @@ activateExtensions (Directive SetDynFlag flags) =
 activateExtensions (Pragma PragmaLanguage exts) = void $ setAll exts
   where
     setAll :: [String] -> StateT DynFlags IO (Maybe String)
-    setAll exts' = do
-      errs <- mapM setExtension exts'
-      return $ msum errs
+    setAll exts' = msum <$> mapM setExtension exts'
 activateExtensions _ = return ()
 
 -- | Parse a single chunk of code, as indicated by the layout of the code.
